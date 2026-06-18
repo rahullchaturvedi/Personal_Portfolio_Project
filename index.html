@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodebyRC | Website Developer for Small Businesses</title>
+    <meta
+      name="description"
+      content="CodebyRC builds fast, mobile-friendly websites for local businesses, coaching centers, clinics, schools, startups, shops, and personal brands."
+    >
+    <meta
+      name="keywords"
+      content="website developer for small businesses, coaching center website, clinic website, local business website, freelance website developer, SEO-friendly website"
+    >
+    <meta name="author" content="CodebyRC">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#060b14">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CodebyRC | Website Developer for Small Businesses">
+    <meta
+      property="og:description"
+      content="Fast, mobile-friendly, and SEO-friendly websites for local businesses, coaching centers, clinics, and personal brands."
+    >
+    <meta property="og:url" content="https://codebyrc.com/">
+    <meta property="og:image" content="https://codebyrc.com/assets/og-cover.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CodebyRC | Website Developer for Small Businesses">
+    <meta
+      name="twitter:description"
+      content="Professional websites for small businesses with WhatsApp CTAs, inquiry forms, mobile responsiveness, and SEO-friendly structure."
+    >
+    <meta name="twitter:image" content="https://codebyrc.com/assets/og-cover.jpg">
+    <link rel="canonical" href="https://codebyrc.com/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="preload" href="style.css" as="style">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preload" href="script.js" as="script">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="page-blur page-blur--one" aria-hidden="true"></div>
+    <div class="page-blur page-blur--two" aria-hidden="true"></div>
+    <div class="page-blur page-blur--three" aria-hidden="true"></div>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <span class="scroll-progress__bar" id="scroll-progress-bar"></span>
+    </div>
+
+    <header class="site-header" id="top">
+      <div class="container nav-shell">
+        <a class="brand" href="#home" aria-label="CodebyRC home">
+          <span class="brand__mark">CR</span>
+          <span class="brand__text">CodebyRC</span>
+        </a>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <ul class="site-nav__list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch to light mode"
+            aria-pressed="false"
+          >
+            <span class="theme-toggle__sun" aria-hidden="true"></span>
+            <span class="theme-toggle__moon" aria-hidden="true"></span>
+            <span class="theme-toggle__label">Theme</span>
+          </button>
+
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section" id="home" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="section-kicker">Website Developer for Local Businesses</p>
+            <h1 id="hero-title">I Build Fast, Mobile-Friendly Websites for Local Businesses</h1>
+            <p class="hero-copy__lead">
+              I help coaching centers, clinics, schools, shops, startups, and personal brands get
+              a clean website that builds trust and brings inquiries through WhatsApp, forms, and
+              Google search.
+            </p>
+
+            <div class="typing-line" aria-live="polite">
+              <span class="typing-line__label">Best for</span>
+              <span class="typing-line__text" id="typed-text">small business websites that get inquiries</span>
+              <span class="typing-line__caret" aria-hidden="true"></span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn btn--primary" href="#contact">Get Free Website Audit</a>
+              <a class="btn btn--secondary" href="#projects">View Sample Work</a>
+            </div>
+
+            <ul class="hero-points" aria-label="Main strengths">
+              <li class="hero-point glass-card">
+                <strong>Looks perfect on phone</strong>
+                <span>Designed mobile first so your customers get a smooth experience on every screen.</span>
+              </li>
+              <li class="hero-point glass-card">
+                <strong>Lead forms with spam protection</strong>
+                <span>Inquiry forms and WhatsApp flow built to reduce junk messages and improve quality leads.</span>
+              </li>
+              <li class="hero-point glass-card">
+                <strong>Fast-loading, easy-to-maintain website</strong>
+                <span>Lightweight code structure that keeps your website simple, clean, and scalable.</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="profile-shell glass-card reveal" aria-label="Profile overview">
+            <span class="profile-shell__badge">Freelance Website Developer for Small Businesses</span>
+            <div class="profile-shell__media">
+              <img
+                id="hero-photo"
+                class="profile-photo"
+                src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20420%20480%27%3E%3Crect%20width%3D%27420%27%20height%3D%27480%27%20rx%3D%2738%27%20fill%3D%27%230c1423%27%2F%3E%3Ccircle%20cx%3D%27210%27%20cy%3D%27170%27%20r%3D%2778%27%20fill%3D%27%234c8dff%27%20opacity%3D%270.18%27%2F%3E%3Ctext%20x%3D%27210%27%20y%3D%27295%27%20fill%3D%27%23ffffff%27%20font-size%3D%2784%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%27%20font-weight%3D%27700%27%3ECR%3C%2Ftext%3E%3C%2Fsvg%3E"
+                alt="Profile illustration for CodebyRC"
+                width="420"
+                height="480"
+                decoding="async"
+                fetchpriority="high"
+              >
+            </div>
+
+            <div class="profile-shell__content">
+              <p class="profile-shell__eyebrow">Small business website specialist</p>
+              <h2>Professional websites built for trust, clarity, and more inquiries.</h2>
+              <p>
+                I create clean, responsive, and SEO-friendly websites for businesses that want a
+                professional online presence without overcomplicated tech.
+              </p>
+
+              <ul class="chip-list" aria-label="Technology stack">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>SEO Friendly</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="about" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-copy reveal">
+            <p class="section-kicker">About Me</p>
+            <h2 class="section-title" id="about-title">Websites built to help businesses look trustworthy and get more inquiries.</h2>
+            <p class="section-text">
+              I build websites for businesses that need trust, clarity, and more inquiries. My
+              focus is simple: clean design, fast loading, mobile responsiveness, basic SEO, and
+              clear call-to-action buttons so visitors know exactly how to contact you.
+            </p>
+            <p class="section-text">
+              Best fit: coaching centers, clinics, schools, gyms, consultants, shops, agencies,
+              and personal brands.
+            </p>
+          </div>
+
+          <div class="about-stack">
+            <article class="about-card glass-card reveal">
+              <h3>What matters most</h3>
+              <p>
+                A website should look professional, explain your service clearly, and make it easy
+                for people to message, call, or submit an inquiry.
+              </p>
+            </article>
+
+            <article class="about-card glass-card reveal">
+              <h3>Built for local trust</h3>
+              <p>
+                I focus on layouts that work well for service businesses and local brands where
+                clear communication, contact details, and mobile usability matter most.
+              </p>
+            </article>
+
+            <article class="about-card glass-card reveal">
+              <h3>Best fit industries</h3>
+              <ul class="check-list">
+                <li>Coaching centers, schools, and education brands</li>
+                <li>Clinics, consultants, gyms, and service professionals</li>
+                <li>Shops, agencies, startups, and personal brands</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Skills</p>
+            <h2 class="section-title" id="skills-title">The core front-end skills behind every website build.</h2>
+            <p class="section-text">
+              I keep the stack simple and practical so the final website stays fast, clean, and
+              easy to maintain.
+            </p>
+          </div>
+
+          <div class="skills-layout">
+            <div class="skill-card-grid">
+              <article class="skill-card glass-card reveal">
+                <h3>HTML5</h3>
+                <p>Semantic sections, clean structure, and strong content hierarchy for SEO and clarity.</p>
+              </article>
+              <article class="skill-card glass-card reveal">
+                <h3>CSS3</h3>
+                <p>Responsive layout systems, glassmorphism cards, animations, and polished UI styling.</p>
+              </article>
+              <article class="skill-card glass-card reveal">
+                <h3>JavaScript</h3>
+                <p>Theme switching, filtering, secure form validation, and interactive client-focused behavior.</p>
+              </article>
+              <article class="skill-card glass-card reveal">
+                <h3>Responsive Design</h3>
+                <p>Every section is designed to work properly on phone, tablet, laptop, and desktop.</p>
+              </article>
+              <article class="skill-card glass-card reveal">
+                <h3>Basic SEO Setup</h3>
+                <p>Meta tags, page structure, heading hierarchy, and content layout built with search visibility in mind.</p>
+              </article>
+              <article class="skill-card glass-card reveal">
+                <h3>Lead-Focused UI</h3>
+                <p>WhatsApp buttons, contact forms, trust sections, and CTA placement that support more inquiries.</p>
+              </article>
+            </div>
+
+            <article class="skills-panel glass-card reveal">
+              <h3>Skill Progress</h3>
+
+              <div class="skill-meter-block">
+                <div class="skill-meter-block__head">
+                  <span>HTML5</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-meter">
+                  <span
+                    class="skill-meter__fill"
+                    data-progress="90"
+                    role="progressbar"
+                    aria-label="HTML5 skill level"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="90"
+                  ></span>
+                </div>
+              </div>
+
+              <div class="skill-meter-block">
+                <div class="skill-meter-block__head">
+                  <span>CSS3</span>
+                  <span>88%</span>
+                </div>
+                <div class="skill-meter">
+                  <span
+                    class="skill-meter__fill"
+                    data-progress="88"
+                    role="progressbar"
+                    aria-label="CSS3 skill level"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="88"
+                  ></span>
+                </div>
+              </div>
+
+              <div class="skill-meter-block">
+                <div class="skill-meter-block__head">
+                  <span>JavaScript</span>
+                  <span>78%</span>
+                </div>
+                <div class="skill-meter">
+                  <span
+                    class="skill-meter__fill"
+                    data-progress="78"
+                    role="progressbar"
+                    aria-label="JavaScript skill level"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="78"
+                  ></span>
+                </div>
+              </div>
+
+              <div class="skill-meter-block">
+                <div class="skill-meter-block__head">
+                  <span>Responsive Design</span>
+                  <span>86%</span>
+                </div>
+                <div class="skill-meter">
+                  <span
+                    class="skill-meter__fill"
+                    data-progress="86"
+                    role="progressbar"
+                    aria-label="Responsive design skill level"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="86"
+                  ></span>
+                </div>
+              </div>
+
+              <div class="skill-meter-block">
+                <div class="skill-meter-block__head">
+                  <span>SEO Basics</span>
+                  <span>74%</span>
+                </div>
+                <div class="skill-meter">
+                  <span
+                    class="skill-meter__fill"
+                    data-progress="74"
+                    role="progressbar"
+                    aria-label="SEO basics skill level"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="74"
+                  ></span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Services</p>
+            <h2 class="section-title" id="services-title">Website services designed for businesses that want a clean and practical online presence.</h2>
+            <p class="section-text">
+              These services are designed around clarity, trust, and lead generation instead of
+              overcomplicated setups.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card glass-card reveal">
+              <h3>Business Website</h3>
+              <p>
+                A clean 3-5 section website with services, about, gallery, contact form, Google
+                Map, and WhatsApp button.
+              </p>
+            </article>
+
+            <article class="service-card glass-card reveal">
+              <h3>Coaching / School Website</h3>
+              <p>
+                Admission-focused website with courses, fees, gallery, enquiry form, testimonials,
+                and location details.
+              </p>
+            </article>
+
+            <article class="service-card glass-card reveal">
+              <h3>Clinic Website</h3>
+              <p>
+                Trust-building website with doctor profile, services, timings, appointment button,
+                maps, and patient-friendly content.
+              </p>
+            </article>
+
+            <article class="service-card glass-card reveal">
+              <h3>Landing Page</h3>
+              <p>
+                One-page website for ads, offers, product launch, or lead generation with strong
+                CTA placement.
+              </p>
+            </article>
+
+            <article class="service-card glass-card reveal">
+              <h3>Portfolio Website</h3>
+              <p>
+                Personal brand website for freelancers, students, creators, consultants, and
+                professionals.
+              </p>
+            </article>
+
+            <article class="service-card glass-card reveal">
+              <h3>Website Maintenance</h3>
+              <p>
+                Small updates, content changes, bug fixes, speed improvement, and monthly support.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pricing" aria-labelledby="pricing-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Pricing</p>
+            <h2 class="section-title" id="pricing-title">Simple pricing for small businesses and service brands.</h2>
+            <p class="section-text">
+              Clear package options so you can choose a starting point based on your website goals
+              and budget.
+            </p>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="pricing-card glass-card reveal">
+              <p class="pricing-card__label">Starter</p>
+              <h3 class="pricing-card__price">&#8377;5,000</h3>
+              <p class="pricing-card__text">
+                1 page website, mobile responsive, WhatsApp button, contact form, basic SEO,
+                delivery in 3-5 days.
+              </p>
+            </article>
+
+            <article class="pricing-card pricing-card--featured glass-card reveal">
+              <p class="pricing-card__label">Business</p>
+              <h3 class="pricing-card__price">&#8377;10,000+</h3>
+              <p class="pricing-card__text">
+                Up to 5 pages, gallery, Google Map, inquiry form, SEO setup, speed optimization,
+                1 month support.
+              </p>
+            </article>
+
+            <article class="pricing-card glass-card reveal">
+              <p class="pricing-card__label">Custom</p>
+              <h3 class="pricing-card__price">&#8377;15,000+</h3>
+              <p class="pricing-card__text">
+                Booking, payment, admin panel or CMS, blog, advanced forms, Google Sheets
+                integration, or special features.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Projects</p>
+            <h2 class="section-title" id="projects-title">Sample website concepts designed around real business needs.</h2>
+            <p class="section-text">
+              These demos are designed to show how the structure, CTA flow, and layout can work
+              for different types of clients.
+            </p>
+          </div>
+
+          <div class="filters reveal" role="toolbar" aria-label="Project category filters">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-button" type="button" data-filter="coaching" aria-pressed="false">Coaching</button>
+            <button class="filter-button" type="button" data-filter="clinic" aria-pressed="false">Clinic</button>
+            <button class="filter-button" type="button" data-filter="business" aria-pressed="false">Business</button>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card glass-card reveal" data-category="coaching">
+              <div class="project-card__media">
+                <img
+                  class="project-image"
+                  data-project-image="coachingdemo"
+                  src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20640%20420%27%3E%3Crect%20width%3D%27640%27%20height%3D%27420%27%20rx%3D%2728%27%20fill%3D%27%230c1423%27%2F%3E%3C%2Fsvg%3E"
+                  alt="Preview of a coaching center website demo"
+                  width="640"
+                  height="420"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="project-card__badge">Coaching Demo</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span>Education</span>
+                  <span>Demo Concept</span>
+                </div>
+                <h3>Coaching Center Website Demo</h3>
+                <p>
+                  Admission-focused demo website for coaching institutes with courses, results,
+                  inquiry form, and WhatsApp CTA.
+                </p>
+                <div class="project-card__actions">
+                  <button class="btn btn--small btn--primary project-demo-button" type="button" data-demo-key="coachingdemo">
+                    View Demo
+                  </button>
+                  <a
+                    class="btn btn--small btn--secondary"
+                    href="https://wa.me/917297082778?text=Hi%20CodebyRC%2C%20I%20want%20a%20website%20similar%20to%20your%20Coaching%20Center%20Website%20Demo."
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Request Similar Website
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card reveal" data-category="clinic">
+              <div class="project-card__media">
+                <img
+                  class="project-image"
+                  data-project-image="clinicdemo"
+                  src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20640%20420%27%3E%3Crect%20width%3D%27640%27%20height%3D%27420%27%20rx%3D%2728%27%20fill%3D%27%230c1423%27%2F%3E%3C%2Fsvg%3E"
+                  alt="Preview of a clinic website demo"
+                  width="640"
+                  height="420"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="project-card__badge">Clinic Demo</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span>Healthcare</span>
+                  <span>Demo Concept</span>
+                </div>
+                <h3>Clinic Website Demo</h3>
+                <p>
+                  Clean clinic website concept with doctor profile, appointment button, services,
+                  timings, and Google Map section.
+                </p>
+                <div class="project-card__actions">
+                  <button class="btn btn--small btn--primary project-demo-button" type="button" data-demo-key="clinicdemo">
+                    View Demo
+                  </button>
+                  <a
+                    class="btn btn--small btn--secondary"
+                    href="https://wa.me/917297082778?text=Hi%20CodebyRC%2C%20I%20want%20a%20website%20similar%20to%20your%20Clinic%20Website%20Demo."
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Request Similar Website
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card reveal" data-category="business">
+              <div class="project-card__media">
+                <img
+                  class="project-image"
+                  data-project-image="businessdemo"
+                  src="data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20640%20420%27%3E%3Crect%20width%3D%27640%27%20height%3D%27420%27%20rx%3D%2728%27%20fill%3D%27%230c1423%27%2F%3E%3C%2Fsvg%3E"
+                  alt="Preview of a business landing page demo"
+                  width="640"
+                  height="420"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="project-card__badge">Business Demo</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span>Lead Generation</span>
+                  <span>Demo Concept</span>
+                </div>
+                <h3>Business Landing Page Demo</h3>
+                <p>
+                  Modern landing page for service businesses with trust badges, offer section,
+                  testimonials, and lead form.
+                </p>
+                <div class="project-card__actions">
+                  <button class="btn btn--small btn--primary project-demo-button" type="button" data-demo-key="businessdemo">
+                    View Demo
+                  </button>
+                  <a
+                    class="btn btn--small btn--secondary"
+                    href="https://wa.me/919876543210?text=Hi%20CodebyRC%2C%20I%20want%20a%20website%20similar%20to%20your%20Business%20Landing%20Page%20Demo."
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Request Similar Website
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="projects-empty" id="projects-empty" hidden>No projects match the selected category.</p>
+        </div>
+      </section>
+
+      <section class="section" id="trust" aria-labelledby="trust-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Trust</p>
+            <h2 class="section-title" id="trust-title">Why Clients Can Trust Me</h2>
+            <p class="section-text">
+              The website should not just look good. It should feel reliable, clear, and easy to
+              work with from start to finish.
+            </p>
+          </div>
+
+          <div class="trust-grid">
+            <article class="service-card glass-card reveal">
+              <h3>Clear Communication</h3>
+              <p>You get simple updates and no confusing technical talk.</p>
+            </article>
+            <article class="service-card glass-card reveal">
+              <h3>Mobile Responsive Design</h3>
+              <p>Your website will work properly on phone, tablet, and desktop.</p>
+            </article>
+            <article class="service-card glass-card reveal">
+              <h3>SEO-Friendly Structure</h3>
+              <p>Proper headings, meta tags, fast layout, and clean content structure.</p>
+            </article>
+            <article class="service-card glass-card reveal">
+              <h3>Lead-Focused Website</h3>
+              <p>WhatsApp buttons, contact forms, and clear CTA sections.</p>
+            </article>
+            <article class="service-card glass-card reveal">
+              <h3>Affordable for Small Businesses</h3>
+              <p>Useful websites without agency-level pricing.</p>
+            </article>
+            <article class="service-card glass-card reveal">
+              <h3>Post-Launch Support</h3>
+              <p>Basic help after delivery for small changes and fixes.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="process" aria-labelledby="process-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Process</p>
+            <h2 class="section-title" id="process-title">My Website Process</h2>
+            <p class="section-text">
+              A simple workflow that keeps the project clear from the first message to launch.
+            </p>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-card glass-card reveal">
+              <span class="process-card__number">01</span>
+              <h3>Requirement Call</h3>
+            </article>
+            <article class="process-card glass-card reveal">
+              <span class="process-card__number">02</span>
+              <h3>Content &amp; Design Direction</h3>
+            </article>
+            <article class="process-card glass-card reveal">
+              <span class="process-card__number">03</span>
+              <h3>Website Development</h3>
+            </article>
+            <article class="process-card glass-card reveal">
+              <span class="process-card__number">04</span>
+              <h3>Mobile + SEO Check</h3>
+            </article>
+            <article class="process-card glass-card reveal">
+              <span class="process-card__number">05</span>
+              <h3>Launch &amp; Support</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-kicker">FAQ</p>
+            <h2 class="section-title" id="faq-title">Questions clients usually ask before getting started.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item glass-card reveal">
+              <summary>How much time does a website take?</summary>
+              <p>A basic one-page website usually takes 3-5 days. A business website may take 7-10 days depending on content.</p>
+            </details>
+
+            <details class="faq-item glass-card reveal">
+              <summary>Do you provide domain and hosting?</summary>
+              <p>Yes, I can guide you with domain and hosting setup.</p>
+            </details>
+
+            <details class="faq-item glass-card reveal">
+              <summary>Can you connect WhatsApp and contact form?</summary>
+              <p>Yes, WhatsApp button, email form, Google Sheet lead storage, and map can be added.</p>
+            </details>
+
+            <details class="faq-item glass-card reveal">
+              <summary>Do you make mobile responsive websites?</summary>
+              <p>Yes, every website is designed for mobile first.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+          <div class="contact-copy reveal">
+            <p class="section-kicker">Contact</p>
+            <h2 class="section-title" id="contact-title">Let's talk about the website your business actually needs.</h2>
+            <p class="section-text">
+              You can message directly on WhatsApp or send your project details through the inquiry
+              form below.
+            </p>
+
+            <div class="contact-whatsapp-card glass-card">
+              <h3>Want a website like this? Send me a message on WhatsApp.</h3>
+              <a
+                class="btn btn--primary"
+                href="https://wa.me/917297082778?text=Hi%20CodebyRC%2C%20I%20want%20to%20discuss%20a%20website%20for%20my%20business."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Chat on WhatsApp
+              </a>
+            </div>
+
+            <div class="contact-info glass-card">
+              <div>
+                <span>Email</span>
+                <a href="mailto:hello@codebyrc.com">hello@codebyrc.com</a>
+              </div>
+              <div>
+                <span>Phone / WhatsApp</span>
+                <a href="tel:+919876543210">+91 7297082778</a>
+              </div>
+              <div>
+                <span>Best Fit</span>
+                <p>Coaching centers, clinics, schools, shops, consultants, startups, and personal brands.</p>
+              </div>
+              <div class="contact-socials">
+                <a href="https://www.linkedin.com/in/codebyrc" target="_blank" rel="noreferrer" aria-label="Visit CodebyRC on LinkedIn">LinkedIn</a>
+                <a href="https://x.com/codebyrc" target="_blank" rel="noreferrer" aria-label="Visit CodebyRC on X">X</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap glass-card reveal">
+            <form id="contact-form" class="contact-form" novalidate>
+              <input
+                class="honeypot"
+                id="company"
+                name="company"
+                type="text"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              >
+              <input id="form-start" name="form-start" type="hidden" value="">
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="name">Name</label>
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    maxlength="80"
+                    required
+                    aria-describedby="name-error"
+                  >
+                  <p class="field-error" id="name-error"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="business-type">Business Type</label>
+                  <select
+                    id="business-type"
+                    name="business-type"
+                    required
+                    aria-describedby="business-type-error"
+                  >
+                    <option value="">Select business type</option>
+                    <option value="Coaching Center">Coaching Center</option>
+                    <option value="Clinic">Clinic</option>
+                    <option value="School">School</option>
+                    <option value="Gym">Gym</option>
+                    <option value="Consultant">Consultant</option>
+                    <option value="Shop">Shop</option>
+                    <option value="Agency">Agency</option>
+                    <option value="Startup">Startup</option>
+                    <option value="Personal Brand">Personal Brand</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <p class="field-error" id="business-type-error"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="phone">Phone / WhatsApp</label>
+                  <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    inputmode="tel"
+                    autocomplete="tel"
+                    maxlength="18"
+                    required
+                    aria-describedby="phone-error"
+                  >
+                  <p class="field-error" id="phone-error"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="website-need">Website Need</label>
+                  <select
+                    id="website-need"
+                    name="website-need"
+                    required
+                    aria-describedby="website-need-error"
+                  >
+                    <option value="">Select website need</option>
+                    <option value="Business Website">Business Website</option>
+                    <option value="Coaching / School Website">Coaching / School Website</option>
+                    <option value="Clinic Website">Clinic Website</option>
+                    <option value="Landing Page">Landing Page</option>
+                    <option value="Portfolio Website">Portfolio Website</option>
+                    <option value="Website Maintenance">Website Maintenance</option>
+                    <option value="Custom Website">Custom Website</option>
+                  </select>
+                  <p class="field-error" id="website-need-error"></p>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="budget">Budget Range</label>
+                  <select
+                    id="budget"
+                    name="budget"
+                    required
+                    aria-describedby="budget-error"
+                  >
+                    <option value="">Select budget range</option>
+                    <option value="Up to Rs. 5,000">Up to &#8377;5,000</option>
+                    <option value="Rs. 5,000 - Rs. 10,000">Rs. 5,000 - Rs. 10,000</option>
+                    <option value="Rs. 10,000 - Rs. 15,000">Rs. 10,000 - Rs. 15,000</option>
+                    <option value="Rs. 15,000+">Rs. 15,000+</option>
+                    <option value="Need custom quote">Need custom quote</option>
+                  </select>
+                  <p class="field-error" id="budget-error"></p>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    maxlength="1200"
+                    required
+                    aria-describedby="message-error"
+                  ></textarea>
+                  <p class="field-error" id="message-error"></p>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn--primary btn--submit" id="submit-button" type="submit">
+                  <span class="btn__label">Send Inquiry</span>
+                  <span class="btn__spinner" aria-hidden="true"></span>
+                </button>
+              </div>
+
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#home" aria-label="CodebyRC home">
+            <span class="brand__mark">CR</span>
+            <span class="brand__text">CodebyRC</span>
+          </a>
+          <p class="site-footer__text">
+            Professional website development for small businesses, coaching centers, clinics,
+            consultants, and personal brands.
+          </p>
+        </div>
+
+        <div class="footer-group">
+          <h2>Quick Links</h2>
+          <ul class="footer-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-group">
+          <h2>Social Links</h2>
+          <ul class="footer-list">
+            <li><a href="https://www.linkedin.com/in/codebyrc" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="https://x.com/codebyrc" target="_blank" rel="noreferrer">X</a></li>
+            <li><a href="mailto:hello@codebyrc.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-meta">
+        <p>Copyright <span id="current-year">2026</span> CodebyRC.</p>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+      Top
+    </button>
+
+    <noscript>
+      <div class="noscript-banner">
+        JavaScript is disabled. The website content is still accessible, and you can contact
+        CodebyRC directly at hello@codebyrc.com.
+      </div>
+    </noscript>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
